@@ -1,0 +1,38 @@
+{
+  "balances": {
+    "alias": "balances",
+    "address": "addr_4909f5954b2a6aa577dc6a53439e2594",
+    "public_key": "4fee53f9d18c067e5705cee71cf7070d70d2ccc913b59e28c7b621d19b88ede80a8288e0c0e275c638aa19637e8777d93e4d76042233234747738a9fb5cb2be1",
+    "private_key": "a97c14e566515794e56ccf1697bdab654aaed34831d9d9f2644a43964b9398d9"
+  },
+  "addr_4909f5954b2a6aa577dc6a53439e2594": {
+    "alias": "balances",
+    "address": "addr_4909f5954b2a6aa577dc6a53439e2594",
+    "public_key": "4fee53f9d18c067e5705cee71cf7070d70d2ccc913b59e28c7b621d19b88ede80a8288e0c0e275c638aa19637e8777d93e4d76042233234747738a9fb5cb2be1",
+    "private_key": "a97c14e566515794e56ccf1697bdab654aaed34831d9d9f2644a43964b9398d9"
+  },
+  "alice": {
+    "alias": "alice",
+    "address": "addr_12b52f68563d6a1db44d4bdfb2430b1b",
+    "public_key": "f5b7838deb638fe8d58b8745ff30007570df22436c50501b73d5c1b894befd078a54e2441b32113ae31fc9b5edb96dc4bc12f4f8138ce77695ff0e24ba405c16",
+    "private_key": "d2cbf97373a847a430465af7bd0195dafc3006f4338b752bee445d63655365f8"
+  },
+  "addr_12b52f68563d6a1db44d4bdfb2430b1b": {
+    "alias": "alice",
+    "address": "addr_12b52f68563d6a1db44d4bdfb2430b1b",
+    "public_key": "f5b7838deb638fe8d58b8745ff30007570df22436c50501b73d5c1b894befd078a54e2441b32113ae31fc9b5edb96dc4bc12f4f8138ce77695ff0e24ba405c16",
+    "private_key": "d2cbf97373a847a430465af7bd0195dafc3006f4338b752bee445d63655365f8"
+  },
+  "bob": {
+    "alias": "bob",
+    "address": "addr_060a6e66e8fd60e99a1c55341a5ac1c2",
+    "public_key": "96208943816593890fa838a5c62909acb7c8c44427414715a168ecc9545bca53a70f53622ea515ce4deece477bc6266e9b836ef82489c3c7c78aca33608552ad",
+    "private_key": "79042f49026eb723c541e5cb6f314ed25e8217e7de1532b48208c1607f36ac0b"
+  },
+  "addr_060a6e66e8fd60e99a1c55341a5ac1c2": {
+    "alias": "bob",
+    "address": "addr_060a6e66e8fd60e99a1c55341a5ac1c2",
+    "public_key": "96208943816593890fa838a5c62909acb7c8c44427414715a168ecc9545bca53a70f53622ea515ce4deece477bc6266e9b836ef82489c3c7c78aca33608552ad",
+    "private_key": "79042f49026eb723c541e5cb6f314ed25e8217e7de1532b48208c1607f36ac0b"
+  }
+}
